@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ 'Edit appointment' if appt else 'New appointment' }}</h2>
+<form method="post" class="card">
+  <label>Patient name <input name="patient_name" required value="{{ appt.patient_name if appt else '' }}"></label>
+  <label>Doctor <input name="doctor" required value="{{ appt.doctor if appt else '' }}"></label>
+  <label>Date <input type="date" name="date" required value="{{ appt.date if appt else '' }}"></label>
+  <label>Time <input type="time" name="time" required value="{{ appt.time if appt else '' }}"></label>
+  <label>Status
+    <select name="status">{% for s in statuses %}<option {{ 'selected' if appt and appt.status == s }}>{{ s }}</option>{% endfor %}</select>
+  </label>
+  <label>Notes <textarea name="notes" rows="3">{{ appt.notes if appt else '' }}</textarea></label>
+  <button type="submit">Save</button> <a href="{{ url_for('index') }}">Cancel</a>
+</form>
+{% endblock %}
