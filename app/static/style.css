@@ -1,0 +1,11 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f8;color:#222}
+header{background:#1f4e79;color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:20px;margin:0}nav a{color:#fff;margin-left:18px;text-decoration:none}
+main{max-width:980px;margin:24px auto;padding:0 16px}footer{text-align:center;color:#777;padding:20px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:9px 10px;border-bottom:1px solid #e3e3e3;text-align:left;font-size:14px}
+th{background:#e7eef5}.card{background:#fff;padding:18px;border-radius:6px;display:grid;gap:12px;max-width:520px}
+label{display:grid;gap:4px;font-size:14px}input,select,textarea{padding:8px;border:1px solid #bbb;border-radius:4px;font-size:14px}
+button{background:#1f4e79;color:#fff;border:0;padding:8px 14px;border-radius:4px;cursor:pointer}button.danger{background:#b3261e}
+.actions{display:flex;gap:10px;align-items:center}.actions form{margin:0}
+.flash{padding:10px 14px;border-radius:4px;margin-bottom:12px}.flash.ok{background:#e1f3e3}.flash.error{background:#fde3e1}
+.badge{padding:2px 8px;border-radius:10px;font-size:12px;background:#ddd}.badge.scheduled{background:#d6e8fb}.badge.completed{background:#d5f0da}.badge.cancelled{background:#f6d6d6}
